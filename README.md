@@ -1,13 +1,11 @@
 # Heryu
 Its a digital mind dump space / tool ( to declutter your brain and work on high level projects / products build with maximum productivity) for hardware process workflow designers 
+ 
 
+its launched and live now ! 
 
-wait 🫷 , its coming soon! 
-
-its launching...
+just go to 'https://heryu.vercel.app' , And use it.
 
 no download and setup.
-
-just go to '' , And use it.
 
 works offline and free ! 
